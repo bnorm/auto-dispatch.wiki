@@ -1,7 +1,7 @@
-Start with the basics:
+Start with the basics.  These are the base classes needed for the example.
 
 ```java
-public class Person {
+class Person {
   int years;
 }
 
